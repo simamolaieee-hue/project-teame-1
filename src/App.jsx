@@ -4,20 +4,23 @@ import Header from "./Header/Header";
 
 import SignUp from "./Header/Navbar/Sign Up";
 import Pictuare from "./Header/Sliderpicture/Pictuare";
-import Categorie from "./Main/Categorie";
 import Login from "./Header/Navbar/Login";
-import Thismonth from "./Main/Thismonth";
-import Picturebetween from "./Main/Picturebetween";
-import Featured from "./Main/Featured";
 import Footer from "./Footer/Footer";
 import Wishlist from "./Wishlist/Wishlist"
-import Ourproduct from "./Main/Ourproduct";
+import MyAccount from "./MyAccount/MyAccount";
+import Component from "./Main/Component";
+import Cart from "./Cart/Cart";
+import Checkout from "./Checkout/Checkout";
 import Todays from "./Main/Todays";
-
+import Categorie from "./Main/Categorie";
+import Thismonth from "./Main/Thismonth";
+import Picturebetween from "./Main/Picturebetween";
 import OurStory from "./Components/OurStory";
 import Contact from "./Components/Contact";
 import ProductDetails from "./Components/ProductDetails";
 import NotFound from "./Components/NotFound";
+import Ourproduct from "./Main/Ourproduct";
+import Featured from "./Main/Featured";
 function App() {
   return (
     <>
