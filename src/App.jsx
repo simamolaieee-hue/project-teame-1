@@ -18,7 +18,7 @@ import Picturebetween from "./Main/Picturebetween";
 import OurStory from "./Components/OurStory";
 import Contact from "./Components/Contact";
 import ProductDetails from "./Components/ProductDetails";
-import NotFound from "./Components/NotFound";
+import NotFound from "./NotFound";
 import Ourproduct from "./Main/Ourproduct";
 import Featured from "./Main/Featured";
 function App() {
@@ -34,7 +34,7 @@ function App() {
           <Route path="/signup" element={<SignUp />} />
           <Route path="/login" element={<Login/>} />
           <Route path="/wishlist" element={<Wishlist/>}/>
-      
+      <Route path="*" element={<NotFound/>}/>
         </Routes>
         <Footer/>
       
