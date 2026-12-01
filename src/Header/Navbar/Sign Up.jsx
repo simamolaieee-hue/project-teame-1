@@ -33,7 +33,7 @@ function SignUp() {
                     <input type="text" placeholder="Password"
                         className="w-80 h-10 mt-5 border-b-1 border-black"
                     />
-                    <button
+                    <button 
                         onClick={handleSignUp}
                         className="w-80 h-10 mt-8 bg-[#DB4444] text-white rounded-[5px]"
                     >
