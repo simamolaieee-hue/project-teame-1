@@ -8,7 +8,7 @@ import {
   Minus,
   Plus,
 } from "lucide-react";
-import { Link } from "react-router-dom";
+
 
 function ProductDetails() {
   const [quantity, setQuantity] = useState(2);
@@ -25,14 +25,11 @@ function ProductDetails() {
           <a
             href="/"
             className="text-gray-500 hover:text-red-500 transition-colors"
-<<<<<<< HEAD
+
           ><Link to={"/myaccount"}>
            Acount
            </Link>
-=======
-          >
-            Acount
->>>>>>> da89c78 (my changed)
+
           </a>
 
           <span>/</span>

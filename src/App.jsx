@@ -13,40 +13,35 @@ import OurStory from "./Components/OurStory";
 import Contact from "./Components/Contact";
 import ProductDetails from "./Components/ProductDetails";
 import NotFound from "./NotFound";
+import Todays from "./Main/Todays";
+import Categorie from "./Main/Categorie";
+import Thismonth from "./Main/Thismonth";
+import Picturebetween from "./Main/Picturebetween";
+import Ourproduct from "./Main/Ourproduct";
+import Featured from "./Main/Featured";
+
 
 function App() {
   return (
     <>
-
-        <Routes>
-          <Route path="/" element={<Component/>}/>
-          <Route path="/contact" element={<Contact/>}/>
-          <Route path="/about" element={<OurStory />} />
-          <Route path="/signup" element={<SignUp />} />
-          <Route path="/login" element={<Login/>} />
-          <Route path="/wishlist" element={<Wishlist/>}/>
-          <Route path="myaccount" element={<MyAccount/>}/>
-          <Route path="*" element={<NotFound/>}/>
-          <Route path="/productdetails/:id" element={<ProductDetails />} />
-        </Routes>
-        <Footer/>
       <Header />
 
       <Routes>
-        <Route path="/" element={<><Pictuare /><Todays /><Categorie /><Thismonth /><Picturebetween /><Ourproduct /><Featured /></>} />
+        <Route path="/" element={<Component />} />
         <Route path="/contact" element={<Contact />} />
-
-        <Route path="/ProductDetails" element={<ProductDetails />} />
         <Route path="/about" element={<OurStory />} />
         <Route path="/signup" element={<SignUp />} />
         <Route path="/login" element={<Login />} />
         <Route path="/wishlist" element={<Wishlist />} />
+        <Route path="myaccount" element={<MyAccount />} />
         <Route path="*" element={<NotFound />} />
-      
+        <Route path="/productdetails/:id" element={<ProductDetails />} />
         <Route path="/Checkout" element={<Checkout />} />
-
       </Routes>
       <Footer />
+
+
+
 
     </>
   )
