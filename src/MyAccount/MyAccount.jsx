@@ -1,4 +1,5 @@
 import React ,{ useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 
 const MyAccount = () => {
   const [savedData, setSavedData] = useState({
@@ -65,7 +66,10 @@ const MyAccount = () => {
         
         <div className="flex justify-between items-center mb-20 text-[14px]">
           <div className="text-gray-400">
-            Home <span className="mx-2">/</span > <span className="text-black">My Account</span>
+            <Link to={"/"}>
+            Home
+            </Link>
+             <span className="mx-2">/</span > <span className="text-black">My Account</span>
           </div >
           <div className="text-gray-600">
             Welcome! <span className="text-[#DB4444] font-medium">My Account</span>

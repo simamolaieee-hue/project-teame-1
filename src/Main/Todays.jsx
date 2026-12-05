@@ -124,7 +124,7 @@ function Todays() {
 
                                 <div className="w-full group ">
 
-
+                                    <Link to={`/productdetails/${item.id}`}>
                                     <div className="relative  h-[190px] bg-[#F5F5F5] rounded-sm flex items-center justify-center overflow-hidden">
 
                                         <span className="absolute top-2 left-2 bg-[#DB4444] text-white text-[10px] px-2 py-1 rounded-sm z-10">
@@ -146,13 +146,12 @@ function Todays() {
                                             </button>
 
                                         </div>
-
                                         <img
                                             src={item.image}
                                             alt={item.name}
                                             className="w-[65%] h-[140px] object-contain"
                                         />
-
+                                        
                                         <button onClick={() => handleAddToCart(item)}
                                          className="absolute bottom-0 left-0 w-full bg-black text-white text-sm py-2 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
                                             <Link to={"/cart"}>
@@ -161,7 +160,7 @@ function Todays() {
                                         </button>
 
                                     </div>
-
+                                    </Link>
                                     <div className="mt-3">
 
                                         <h3 className="text-xs font-medium truncate">
