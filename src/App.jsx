@@ -17,8 +17,6 @@ import NotFound from "./NotFound";
 function App() {
   return (
     <>
-      
-        <Header />
 
         <Routes>
           <Route path="/" element={<Component/>}/>
@@ -32,7 +30,24 @@ function App() {
           <Route path="/productdetails/:id" element={<ProductDetails />} />
         </Routes>
         <Footer/>
+      <Header />
+
+      <Routes>
+        <Route path="/" element={<><Pictuare /><Todays /><Categorie /><Thismonth /><Picturebetween /><Ourproduct /><Featured /></>} />
+        <Route path="/contact" element={<Contact />} />
+
+        <Route path="/ProductDetails" element={<ProductDetails />} />
+        <Route path="/about" element={<OurStory />} />
+        <Route path="/signup" element={<SignUp />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/wishlist" element={<Wishlist />} />
+        <Route path="*" element={<NotFound />} />
       
+        <Route path="/Checkout" element={<Checkout />} />
+
+      </Routes>
+      <Footer />
+
     </>
   )
 }
